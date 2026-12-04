@@ -5,6 +5,21 @@ import type { ImagesApi, ImagesModel } from "./types.ts";
 
 export const IMAGE_MODELS = {
 	openrouter: {
+		"black-forest-labs/flux-3-1-image": {
+			id: "black-forest-labs/flux-3-1-image",
+			name: "Black Forest Labs: FLUX 3.1 Image",
+			api: "openrouter-images",
+			provider: "openrouter",
+			baseUrl: "https://openrouter.ai/api/v1",
+			input: ["text", "image"],
+			output: ["image"],
+			cost: {
+				input: 0,
+				output: 0,
+				cacheRead: 0,
+				cacheWrite: 0,
+			},
+		} satisfies ImagesModel<"openrouter-images">,
 		"black-forest-labs/flux-3-image": {
 			id: "black-forest-labs/flux-3-image",
 			name: "Black Forest Labs: FLUX 3 Image",
@@ -642,6 +657,21 @@ export const IMAGE_MODELS = {
 			provider: "openrouter",
 			baseUrl: "https://openrouter.ai/api/v1",
 			input: ["text", "image"],
+			output: ["image"],
+			cost: {
+				input: 0,
+				output: 0,
+				cacheRead: 0,
+				cacheWrite: 0,
+			},
+		} satisfies ImagesModel<"openrouter-images">,
+		"recraft/recraft-v2": {
+			id: "recraft/recraft-v2",
+			name: "Recraft: Recraft V2",
+			api: "openrouter-images",
+			provider: "openrouter",
+			baseUrl: "https://openrouter.ai/api/v1",
+			input: ["text"],
 			output: ["image"],
 			cost: {
 				input: 0,
