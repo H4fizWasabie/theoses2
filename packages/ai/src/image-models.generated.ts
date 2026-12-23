@@ -335,6 +335,21 @@ export const IMAGE_MODELS = {
 				cacheWrite: 0,
 			},
 		} satisfies ImagesModel<"openrouter-images">,
+		"google/gemini-nano-banana-3:batch": {
+			id: "google/gemini-nano-banana-3:batch",
+			name: "Google: Nano Banana 3 (batch)",
+			api: "openrouter-images",
+			provider: "openrouter",
+			baseUrl: "https://openrouter.ai/api/v1",
+			input: ["image", "text"],
+			output: ["image", "text"],
+			cost: {
+				input: 0.75,
+				output: 3.75,
+				cacheRead: 0.075,
+				cacheWrite: 0,
+			},
+		} satisfies ImagesModel<"openrouter-images">,
 		"krea/k3-edit": {
 			id: "krea/k3-edit",
 			name: "Krea: K3 Edit",
@@ -1118,6 +1133,21 @@ export const IMAGE_MODELS = {
 		"sourceful/riverflow-v2.6-pro": {
 			id: "sourceful/riverflow-v2.6-pro",
 			name: "Sourceful: Riverflow V2.6 Pro",
+			api: "openrouter-images",
+			provider: "openrouter",
+			baseUrl: "https://openrouter.ai/api/v1",
+			input: ["text", "image"],
+			output: ["image"],
+			cost: {
+				input: 0,
+				output: 0,
+				cacheRead: 0,
+				cacheWrite: 0,
+			},
+		} satisfies ImagesModel<"openrouter-images">,
+		"sourceful/riverflow-v2.7-pro": {
+			id: "sourceful/riverflow-v2.7-pro",
+			name: "Sourceful: Riverflow V2.7 Pro",
 			api: "openrouter-images",
 			provider: "openrouter",
 			baseUrl: "https://openrouter.ai/api/v1",
